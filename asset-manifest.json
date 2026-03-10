@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sticker-shop/static/css/main.8f46b626.css",
+    "main.js": "/sticker-shop/static/js/main.b9701144.js",
+    "static/js/453.4f9759ee.chunk.js": "/sticker-shop/static/js/453.4f9759ee.chunk.js",
+    "index.html": "/sticker-shop/index.html",
+    "main.8f46b626.css.map": "/sticker-shop/static/css/main.8f46b626.css.map",
+    "main.b9701144.js.map": "/sticker-shop/static/js/main.b9701144.js.map",
+    "453.4f9759ee.chunk.js.map": "/sticker-shop/static/js/453.4f9759ee.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8f46b626.css",
+    "static/js/main.b9701144.js"
+  ]
+}
